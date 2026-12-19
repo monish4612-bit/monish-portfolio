@@ -7,8 +7,11 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="hero">
-    <nav class="nav">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
       <div class="logo">Monish<span>.dev</span></div>
       <div class="nav-links">
         <a href="#skills">Skills</a>
@@ -17,9 +20,12 @@
         <a href="https://github.com/monish4612-bit" target="_blank" rel="noopener">GitHub</a>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">☀️</button>
       </div>
-    </nav>
+    </div>
+  </nav>
+
+  <header class="hero">
     <div class="hero-content">
-      <p class="tag">Available for Hackathons &amp; Collaborations</p>
+      <div class="status-pill"><span class="dot"></span> Open to Hackathons &amp; Collaborations</div>
       <h1>Hi, I'm <span>Monish S</span></h1>
       <p class="typing-line">I build <span id="typed-role"></span><span class="cursor">|</span></p>
       <p class="subtitle">
@@ -29,6 +35,11 @@
         <a class="btn primary" href="#projects">Explore Projects</a>
         <a class="btn secondary" href="https://github.com/monish4612-bit" target="_blank" rel="noopener">GitHub Profile</a>
       </div>
+      <div class="stats-bar">
+        <div class="stat"><strong>4+</strong><span>GitHub Repos</span></div>
+        <div class="stat"><strong>2</strong><span>Hackathons</span></div>
+        <div class="stat"><strong>ESP32-S3</strong><span>KiCad • Python • OpenCV</span></div>
+      </div>
     </div>
   </header>
 
@@ -36,15 +47,18 @@
     <section id="skills" class="section reveal">
       <h2>Skills &amp; Tools</h2>
       <div class="skills-grid">
-        <div class="skill-card">
+        <div class="skill-card glow-card">
+          <div class="card-icon">⚡</div>
           <h3>Embedded &amp; Hardware</h3>
           <p>ESP32-S3, KiCad PCB Design, Sensor Integration (MPU-6050, DS18B20, I2S MEMS, Current/IR)</p>
         </div>
-        <div class="skill-card">
+        <div class="skill-card glow-card">
+          <div class="card-icon">💻</div>
           <h3>Programming</h3>
           <p>C Programming, Python, Embedded C / ESP-IDF, HTML, CSS &amp; JavaScript</p>
         </div>
-        <div class="skill-card">
+        <div class="skill-card glow-card">
+          <div class="card-icon">👁️</div>
           <h3>Vision &amp; AI</h3>
           <p>OpenCV, TinyML / Edge Impulse, Real-time Telemetry</p>
         </div>
@@ -63,39 +77,43 @@
       </div>
 
       <div class="projects-grid">
-        <article class="project-card" data-category="hardware">
+        <article class="project-card glow-card" data-category="hardware">
           <div class="project-badge">Hardware Hackathon 4.0</div>
           <h3>PredicTech — Predictive Maintenance</h3>
           <p>
-            Low-cost, retrofit predictive maintenance node for industrial machinery using Glyph ESP32-S3, custom KiCad PCB, 3D-printed enclosure, and multi-modal sensors (vibration, temperature, acoustics, current, RPM).
+            Low-cost, retrofit predictive maintenance node for industrial machinery using Glyph ESP32-S3, custom KiCad PCB, 3D-printed enclosure, and multi-modal sensors.
           </p>
+          <div class="tech-tags"><span>ESP32-S3</span><span>KiCad</span><span>TinyML</span></div>
           <a href="https://github.com/monish4612-bit/Hardware_Hackathon4.0_PredicTech" target="_blank" rel="noopener">View on GitHub →</a>
         </article>
 
-        <article class="project-card" data-category="ai">
+        <article class="project-card glow-card" data-category="ai">
           <div class="project-badge">Healthcare AI</div>
           <h3>HealthOS</h3>
           <p>
             Voice-enabled HealthOS — a family health memory and management prototype.
           </p>
+          <div class="tech-tags"><span>Voice AI</span><span>Prototype</span></div>
           <a href="https://github.com/monish4612-bit/healthos" target="_blank" rel="noopener">View on GitHub →</a>
         </article>
 
-        <article class="project-card" data-category="backend">
+        <article class="project-card glow-card" data-category="backend">
           <div class="project-badge">Backend / SIH</div>
           <h3>SIH EOA Backend &amp; Personal Backend</h3>
           <p>
             Backend services and APIs built for Smart India Hackathon (SIH) and personal projects.
           </p>
+          <div class="tech-tags"><span>Backend</span><span>APIs</span></div>
           <span class="muted">Private Repositories on GitHub</span>
         </article>
 
-        <article class="project-card" data-category="ai">
+        <article class="project-card glow-card" data-category="ai">
           <div class="project-badge">Local Workbench</div>
           <h3>OpenCV, Python &amp; C Programming</h3>
           <p>
             Computer vision experiments with OpenCV, Python automation scripts, and core C programming projects.
           </p>
+          <div class="tech-tags"><span>OpenCV</span><span>Python</span><span>C</span></div>
           <span class="muted">Local Projects</span>
         </article>
       </div>
@@ -104,12 +122,12 @@
     <section id="certificates" class="section reveal">
       <h2>Certificates &amp; Hackathons</h2>
       <div class="cert-list">
-        <div class="cert-item">
-          <h3>Hardware Hackathon 4.0</h3>
+        <div class="cert-item glow-card">
+          <h3>🏆 Hardware Hackathon 4.0</h3>
           <p>Retrofit &amp; Revive — Predictive Maintenance for Industrial Machinery (Team PredicTech)</p>
         </div>
-        <div class="cert-item">
-          <h3>Smart India Hackathon (SIH)</h3>
+        <div class="cert-item glow-card">
+          <h3>🏆 Smart India Hackathon (SIH)</h3>
           <p>Backend &amp; System Development</p>
         </div>
       </div>
